@@ -1,0 +1,11 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.completableFuture
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.forkJoinPool
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.lockFreeStackPush
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.platformThreadsFixed
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.synchronizedStackPush
+inline,com/concurrency/benchmarks/ConcurrencyBenchmarks.virtualThreads
